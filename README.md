@@ -5,12 +5,12 @@ The web app is at https://6dx.resc.sa.
 
 تنزيلات تطبيقات 6dx لإدارة المهام والمشاريع. نسخة الويب على https://6dx.resc.sa
 
-| Platform | File | Status |
+| Platform | Download (1.0.0) | Note |
 | --- | --- | --- |
-| Android | `.apk` | Not released yet |
-| macOS | `.dmg` | Not released yet |
-| Windows | `.msix` | Not released yet |
-| iOS | App Store / TestFlight | Not released yet |
+| Android 7+ | [6dx-1.0.0-android.apk](https://github.com/Hafez-Code/6dx/releases/download/v1.0.0/6dx-1.0.0-android.apk) | Allow installing unknown apps |
+| macOS 12+ | [6dx-1.0.0-macos.dmg](https://github.com/Hafez-Code/6dx/releases/download/v1.0.0/6dx-1.0.0-macos.dmg) | Not notarized: choose “Open Anyway” in Privacy & Security |
+| iOS 15+ | [6dx-1.0.0-ios-unsigned.ipa](https://github.com/Hafez-Code/6dx/releases/download/v1.0.0/6dx-1.0.0-ios-unsigned.ipa) | Unsigned: needs AltStore or Sideloadly and your Apple ID |
+| Windows | | Not released yet |
 
 Released files are listed under [Releases](../../releases), each with its SHA-256.
-iPhone and iPad apps can't be installed from a file here; they will come through Apple.
+The iOS file is for people who can sign apps themselves; an App Store version will come later.
